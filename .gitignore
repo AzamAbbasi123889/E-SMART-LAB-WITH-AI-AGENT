@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables (SENSITIVE)
+.env
+.env.local
+.env.production
+
+# Firebase service account (SENSITIVE - NEVER upload this)
+serviceAccountKey.json
+
+# Build output
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp scripts
+add_problems.js
+seed_content.js
+load_problems.js
+
+# Gemini agent files
+.gemini/
